@@ -1,3 +1,7 @@
+NAME: BENNY
+CLG NAME: AU COLLEGE OF ENGINEERING
+PHN NO: 9063579077
+
 # 📌 Employee Attendance System
 
 A simple full-stack attendance tracking system built using:
@@ -62,7 +66,7 @@ Backend will start at: http://localhost:5000
 
 ### Setup Frontend
 ```sh
-cd frontend/tap
+cd frontend
 npm install
 npm run dev
 ```
