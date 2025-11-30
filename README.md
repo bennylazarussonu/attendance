@@ -1,3 +1,7 @@
+NAME: BENNY
+CLG NAME: AU COLLEGE OF ENGINEERING
+PHN NO: 9063579077
+
 # 📌 Employee Attendance System
 
 A simple full-stack attendance tracking system built using:
