@@ -62,7 +62,7 @@ Backend will start at: http://localhost:5000
 
 ### Setup Frontend
 ```sh
-cd frontend/tap
+cd frontend
 npm install
 npm run dev
 ```
